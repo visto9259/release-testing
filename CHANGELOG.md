@@ -1,23 +1,21 @@
 # Changelog
 
-## 1.0.0 - TBD
+## 1.0.0 - 2026-12-01
 
-### Added
 
-- Nothing.
+-----
 
-### Changed
+### Release Notes for [1.0.0](https://github.com/visto9259/release-testing/milestone/1)
 
-- Nothing.
+some text
 
-### Deprecated
+### 1.0.0
 
-- Nothing.
+- Total issues resolved: **1**
+- Total pull requests resolved: **0**
+- Total contributors: **1**
 
-### Removed
+#### bug
 
-- Nothing.
+ - [1: Test issue](https://github.com/visto9259/release-testing/issues/1) thanks to @visto9259
 
-### Fixed
-
-- Nothing.
