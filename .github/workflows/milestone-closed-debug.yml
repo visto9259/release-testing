@@ -9,4 +9,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Echo event path
-        run: cat "$GITHUB_EVENT_PATH"
+        run: echo "$GITHUB_EVENT_PATH"
