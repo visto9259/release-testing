@@ -1,0 +1,12 @@
+name: "Debug info on milestone closed"
+on:
+  milestone:
+    types:
+      - closed
+
+jobs:
+  show-info:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Echo event path
+        run: cat "$GITHUB_EVENT_PATH"
