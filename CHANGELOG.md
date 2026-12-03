@@ -2,6 +2,21 @@
 
 This is a changelog
 
+## 1.2.3 - 2026-12-03
+
+
+-----
+
+### Release Notes for [1.2.3](https://github.com/visto9259/release-testing/milestone/8)
+
+1.2.x bugfix release (patch)
+
+### 1.2.3
+
+- Total issues resolved: **0**
+- Total pull requests resolved: **0**
+- Total contributors: **0**
+
 ## 1.2.2 - 2026-12-03
 
 
