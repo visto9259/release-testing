@@ -9,4 +9,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Echo event path
-        run: cat "$GITHUB_EVENT_PATH"
+#        run: echo "$GITHUB_EVENT_PATH"
+        run: |
+          echo "::group::Event payload ($GITHUB_EVENT_NAME)"
+          jq . "$GITHUB_EVENT_PATH"
+          echo "::endgroup::"
