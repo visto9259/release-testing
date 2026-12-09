@@ -2,6 +2,28 @@
 
 This is a changelog
 
+## 1.5.0 - TBD
+
+### Added
+
+- Nothing.
+
+### Changed
+
+- Nothing.
+
+### Deprecated
+
+- Nothing.
+
+### Removed
+
+- Nothing.
+
+### Fixed
+
+- Nothing.
+
 ## 1.4.0 - 2026-12-09
 
 
