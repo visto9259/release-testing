@@ -2,27 +2,22 @@
 
 This is a changelog
 
-## 1.4.0 - TBD
+## 1.4.0 - 2026-12-09
 
-### Added
 
-- Nothing.
+-----
 
-### Changed
+### Release Notes for [1.4.0](https://github.com/visto9259/release-testing/milestone/11)
 
-- Nothing.
+Feature release (minor)
 
-### Deprecated
+### 1.4.0
 
-- Nothing.
+- Total issues resolved: **1**
+- Total pull requests resolved: **0**
+- Total contributors: **1**
 
-### Removed
-
-- Nothing.
-
-### Fixed
-
-- Nothing.
+ - [14: Test for 1.4.0](https://github.com/visto9259/release-testing/issues/14) thanks to @visto9259
 
 ## 1.2.3 - 2026-12-03
 
